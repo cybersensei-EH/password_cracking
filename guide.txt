@@ -1,0 +1,14 @@
+description on how hard the challenges can be 
+the following order is recommended for everyone in solving the challenges
+
+crack in the following mannerg
+clients.zip
+challenge2.pdf
+recon_guide.docx
+excel_challenge/xlsx
+id_rsa_challenge
+
+
+
+
+More files to be provided with time
